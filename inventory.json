@@ -1,7 +1,7 @@
 {
   "dealership": "Vancouver Honda",
-  "generated_at": "2026-12-10T00:41:53",
-  "vehicle_count": 1638,
+  "generated_at": "2026-12-10T21:35:36",
+  "vehicle_count": 1642,
   "currency": "CAD",
   "note": "Index of vehicles published by AiOptics. Each vehicle links to its full detail page, which carries the complete structured data (odometer, trim, color, stock, etc.).",
   "vehicles": [
@@ -7206,6 +7206,12 @@
     },
     {
       "name": "Civic LX2027 Honda",
+      "vin": "2HGFE2F25VH101443",
+      "url": "https://willyml1979-dotcom.github.io/vancouver-honda-mirror/new/b518c3b73f9e.html",
+      "condition": "new"
+    },
+    {
+      "name": "Civic LX2027 Honda",
       "vin": "2HGFE2F29VH101123",
       "url": "https://willyml1979-dotcom.github.io/vancouver-honda-mirror/new/ab44663a8cb2.html",
       "condition": "new"
@@ -7935,10 +7941,12 @@
       "condition": "new"
     },
     {
-      "name": "CR-V Hybrid TOURING HYBRID2027 Honda",
-      "vin": "2HKRS6H90VH202693",
+      "name": "New Vehicle Inventoryat Vancouver Honda",
+      "vin": "2HKRS6H60TH213681",
       "url": "https://willyml1979-dotcom.github.io/vancouver-honda-mirror/new/7ceb9a118515.html",
-      "condition": "new"
+      "condition": "new",
+      "price": 51326.0,
+      "price_currency": "CAD"
     },
     {
       "name": "CR-V Hybrid TOURING HYBRID2027 Honda",
@@ -8007,10 +8015,12 @@
       "condition": "new"
     },
     {
-      "name": "CR-V Hybrid TOURING HYBRID2027 Honda",
-      "vin": "2HKRS6H98VH204188",
+      "name": "New Vehicle Inventoryat Vancouver Honda",
+      "vin": "2HKRS6H60TH213681",
       "url": "https://willyml1979-dotcom.github.io/vancouver-honda-mirror/new/32995aa3c0e7.html",
-      "condition": "new"
+      "condition": "new",
+      "price": 51326.0,
+      "price_currency": "CAD"
     },
     {
       "name": "CR-V Hybrid TOURING HYBRID2027 Honda",
@@ -8061,10 +8071,12 @@
       "condition": "new"
     },
     {
-      "name": "CR-V Hybrid TOURING HYBRID2027 Honda",
-      "vin": "2HKRS6H92VH204607",
+      "name": "New Vehicle Inventoryat Vancouver Honda",
+      "vin": "2HKRS6H60TH213681",
       "url": "https://willyml1979-dotcom.github.io/vancouver-honda-mirror/new/30d3741e01c3.html",
-      "condition": "new"
+      "condition": "new",
+      "price": 51326.0,
+      "price_currency": "CAD"
     },
     {
       "name": "CR-V Hybrid TOURING HYBRID2027 Honda",
@@ -8109,10 +8121,12 @@
       "condition": "new"
     },
     {
-      "name": "CR-V Hybrid TOURING HYBRID2027 Honda",
-      "vin": "2HKRS6H94VH204253",
+      "name": "New Vehicle Inventoryat Vancouver Honda",
+      "vin": "2HKRS6H60TH213681",
       "url": "https://willyml1979-dotcom.github.io/vancouver-honda-mirror/new/a93336ec3869.html",
-      "condition": "new"
+      "condition": "new",
+      "price": 51326.0,
+      "price_currency": "CAD"
     },
     {
       "name": "CR-V Hybrid SPORT HYBRID2027 Honda",
@@ -8127,10 +8141,12 @@
       "condition": "new"
     },
     {
-      "name": "CR-V Hybrid TOURING HYBRID2027 Honda",
-      "vin": "2HKRS6H90VH205075",
+      "name": "New Vehicle Inventoryat Vancouver Honda",
+      "vin": "2HKRS6H60TH213681",
       "url": "https://willyml1979-dotcom.github.io/vancouver-honda-mirror/new/560a8815b9af.html",
-      "condition": "new"
+      "condition": "new",
+      "price": 51326.0,
+      "price_currency": "CAD"
     },
     {
       "name": "CR-V Hybrid TOURING HYBRID2027 Honda",
@@ -8538,6 +8554,12 @@
       "name": "CR-V Hybrid TOURING HYBRID2027 Honda",
       "vin": "2HKRS6H9XVH208937",
       "url": "https://willyml1979-dotcom.github.io/vancouver-honda-mirror/new/7113692adf8a.html",
+      "condition": "new"
+    },
+    {
+      "name": "CR-V Hybrid TOURING HYBRID2027 Honda",
+      "vin": "2HKRS6H9XVH208937",
+      "url": "https://willyml1979-dotcom.github.io/vancouver-honda-mirror/new/dc43093998fd.html",
       "condition": "new"
     },
     {
@@ -9072,6 +9094,12 @@
       "name": "CR-V LX AWD2027 Honda",
       "vin": "2HKRS4H20VH104089",
       "url": "https://willyml1979-dotcom.github.io/vancouver-honda-mirror/new/808dce2bd018.html",
+      "condition": "new"
+    },
+    {
+      "name": "CR-V LX AWD2027 Honda",
+      "vin": "2HKRS4H20VH104089",
+      "url": "https://willyml1979-dotcom.github.io/vancouver-honda-mirror/new/19f8a9846bcf.html",
       "condition": "new"
     },
     {
@@ -9756,6 +9784,12 @@
       "name": "Passport Trailsport Blackout2027 Honda",
       "vin": "5FNYF9H55VB500301",
       "url": "https://willyml1979-dotcom.github.io/vancouver-honda-mirror/new/18a6114b1842.html",
+      "condition": "new"
+    },
+    {
+      "name": "Passport Trailsport Touring2027 Honda",
+      "vin": "5FNYF9H87VB500259",
+      "url": "https://willyml1979-dotcom.github.io/vancouver-honda-mirror/new/6735a1190643.html",
       "condition": "new"
     },
     {
