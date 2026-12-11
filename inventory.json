@@ -1,7 +1,7 @@
 {
   "dealership": "Vancouver Honda",
-  "generated_at": "2026-12-10T21:35:36",
-  "vehicle_count": 1642,
+  "generated_at": "2026-12-10T23:59:32",
+  "vehicle_count": 1650,
   "currency": "CAD",
   "note": "Index of vehicles published by AiOptics. Each vehicle links to its full detail page, which carries the complete structured data (odometer, trim, color, stock, etc.).",
   "vehicles": [
@@ -27,6 +27,12 @@
       "name": "Integra Type S 6MT2024 Acura",
       "vin": "19UDE5G92RA800425",
       "url": "https://willyml1979-dotcom.github.io/vancouver-honda-mirror/used/e682fb690eea.html",
+      "condition": "used"
+    },
+    {
+      "name": "Integra Elite A-Spec CVT2024 Acura",
+      "vin": "19UDE4H62RA800293",
+      "url": "https://willyml1979-dotcom.github.io/vancouver-honda-mirror/used/19d02ce994fd.html",
       "condition": "used"
     },
     {
@@ -484,6 +490,12 @@
       "condition": "used"
     },
     {
+      "name": "SQ7 4.0T quattro 8sp Tiptronic2020 Audi",
+      "vin": "WA1AWAF75LD008499",
+      "url": "https://willyml1979-dotcom.github.io/vancouver-honda-mirror/used/f2f96155a81e.html",
+      "condition": "used"
+    },
+    {
       "name": "SQ7 4.0 TFSI quattro2026 Audi",
       "vin": "WA1AWBF74TD012971",
       "url": "https://willyml1979-dotcom.github.io/vancouver-honda-mirror/used/3bf5eb09a21b.html",
@@ -764,6 +776,12 @@
       "condition": "used"
     },
     {
+      "name": "X1 xDrive28i2023 BMW",
+      "vin": "WBX73EF03P5X75337",
+      "url": "https://willyml1979-dotcom.github.io/vancouver-honda-mirror/used/d33f0b8c941d.html",
+      "condition": "used"
+    },
+    {
       "name": "X1 M35i xDrive2024 BMW",
       "vin": "WBX13EF03R5021685",
       "url": "https://willyml1979-dotcom.github.io/vancouver-honda-mirror/used/493b16d302d4.html",
@@ -879,6 +897,12 @@
       "name": "Escalade 4WD Sport2024 Cadillac",
       "vin": "1GYS4EKT6RR302719",
       "url": "https://willyml1979-dotcom.github.io/vancouver-honda-mirror/used/de0d8bcfbcb3.html",
+      "condition": "used"
+    },
+    {
+      "name": "Escalade 4WD Sport2025 Cadillac",
+      "vin": "1GYS9FRL2SR195106",
+      "url": "https://willyml1979-dotcom.github.io/vancouver-honda-mirror/used/a90ab6651f80.html",
       "condition": "used"
     },
     {
@@ -1444,15 +1468,15 @@
       "condition": "used"
     },
     {
-      "name": "Civic Sedan LX CVT2020 Honda",
-      "vin": "2HGFC2F50LH002011",
-      "url": "https://willyml1979-dotcom.github.io/vancouver-honda-mirror/used/3fb8e0e48b8f.html",
+      "name": "Civic Sedan SE CVT2018 Honda",
+      "vin": "2HGFC2F64JH024423",
+      "url": "https://willyml1979-dotcom.github.io/vancouver-honda-mirror/used/514260dc5187.html",
       "condition": "used"
     },
     {
-      "name": "Civic Sedan EX CVT2022 Honda",
-      "vin": "2HGFE2F39NH130291",
-      "url": "https://willyml1979-dotcom.github.io/vancouver-honda-mirror/used/beff67290a49.html",
+      "name": "Civic Sedan LX CVT2020 Honda",
+      "vin": "2HGFC2F50LH002011",
+      "url": "https://willyml1979-dotcom.github.io/vancouver-honda-mirror/used/3fb8e0e48b8f.html",
       "condition": "used"
     },
     {
@@ -1505,8 +1529,8 @@
     },
     {
       "name": "CR-V Hybrid EX-L AWD2025 Honda",
-      "vin": "2HKRS6H73SH201726",
-      "url": "https://willyml1979-dotcom.github.io/vancouver-honda-mirror/used/54cba71baf74.html",
+      "vin": "2HKRS6H70SH213364",
+      "url": "https://willyml1979-dotcom.github.io/vancouver-honda-mirror/used/657c6c1f3352.html",
       "condition": "used"
     },
     {
@@ -1549,12 +1573,6 @@
       "name": "CR-V LX 4WD2021 Honda",
       "vin": "2HKRW2H29MH230085",
       "url": "https://willyml1979-dotcom.github.io/vancouver-honda-mirror/used/c039c0b23bcb.html",
-      "condition": "used"
-    },
-    {
-      "name": "CR-V LX 4WD2021 Honda",
-      "vin": "2HKRW2H21MH202328",
-      "url": "https://willyml1979-dotcom.github.io/vancouver-honda-mirror/used/8260d44432ef.html",
       "condition": "used"
     },
     {
@@ -1616,12 +1634,6 @@
       "name": "HR-V LX 2WD2023 Honda",
       "vin": "3CZRZ1H34PM100959",
       "url": "https://willyml1979-dotcom.github.io/vancouver-honda-mirror/used/c9d868a9d354.html",
-      "condition": "used"
-    },
-    {
-      "name": "HR-V LX 2WD2023 Honda",
-      "vin": "3CZRZ1H30PM100845",
-      "url": "https://willyml1979-dotcom.github.io/vancouver-honda-mirror/used/7e554ef0381d.html",
       "condition": "used"
     },
     {
@@ -1717,6 +1729,12 @@
       "condition": "used"
     },
     {
+      "name": "Pilot V6 EXL NAVI 6AT AWD2017 Honda",
+      "vin": "5FNYF6H7XHB506888",
+      "url": "https://willyml1979-dotcom.github.io/vancouver-honda-mirror/used/95e58a5c2cd9.html",
+      "condition": "used"
+    },
+    {
       "name": "Pilot EX HS 6AT2019 Honda",
       "vin": "5FNYF6H30KB506449",
       "url": "https://willyml1979-dotcom.github.io/vancouver-honda-mirror/used/7c14efdb4e31.html",
@@ -1771,6 +1789,12 @@
       "condition": "used"
     },
     {
+      "name": "Elantra GT Sport DCT2018 Hyundai",
+      "vin": "KMHH35LEXJU035178",
+      "url": "https://willyml1979-dotcom.github.io/vancouver-honda-mirror/used/5b26562d8ba6.html",
+      "condition": "used"
+    },
+    {
       "name": "Elantra Hybrid Luxury2023 Hyundai",
       "vin": "KMHLN4AJ0PU036900",
       "url": "https://willyml1979-dotcom.github.io/vancouver-honda-mirror/used/edd8421ce8df.html",
@@ -1813,15 +1837,15 @@
       "condition": "used"
     },
     {
-      "name": "IONIQ 6 Preferred AWD Long Range w/Ultimate Pkg2025 Hyundai",
-      "vin": "KMHM54AC1SA102791",
-      "url": "https://willyml1979-dotcom.github.io/vancouver-honda-mirror/used/cb61223fb995.html",
+      "name": "IONIQ 5 Preferred AWD Long Range w/Ultimate Pkg2024 Hyundai",
+      "vin": "KM8KRDDF8RU281213",
+      "url": "https://willyml1979-dotcom.github.io/vancouver-honda-mirror/used/245658cf4bc0.html",
       "condition": "used"
     },
     {
-      "name": "Kona 2.0L AWD Preferred2019 Hyundai",
-      "vin": "KM8K2CAA9KU218747",
-      "url": "https://willyml1979-dotcom.github.io/vancouver-honda-mirror/used/daf8180b12d8.html",
+      "name": "IONIQ 6 Preferred AWD Long Range w/Ultimate Pkg2025 Hyundai",
+      "vin": "KMHM54AC1SA102791",
+      "url": "https://willyml1979-dotcom.github.io/vancouver-honda-mirror/used/cb61223fb995.html",
       "condition": "used"
     },
     {
@@ -1983,6 +2007,12 @@
       "condition": "used"
     },
     {
+      "name": "F-PACE 30t AWD 300 Sport2020 Jaguar",
+      "vin": "SADCN2GX1LA635955",
+      "url": "https://willyml1979-dotcom.github.io/vancouver-honda-mirror/used/0c2857f2a1f0.html",
+      "condition": "used"
+    },
+    {
       "name": "F-PACE P575 SVR 575 Edition Auto2025 Jaguar",
       "vin": "SADCZ2FE6SA752126",
       "url": "https://willyml1979-dotcom.github.io/vancouver-honda-mirror/used/7b7b528db2ba.html",
@@ -2115,6 +2145,12 @@
       "condition": "used"
     },
     {
+      "name": "Telluride SX Limited AWD2023 Kia",
+      "vin": "5XYP5DGC8PG384539",
+      "url": "https://willyml1979-dotcom.github.io/vancouver-honda-mirror/used/37d2d6375586.html",
+      "condition": "used"
+    },
+    {
       "name": "Temerario2026 Lamborghini",
       "vin": "ZHWCC1ZC6TLA02629",
       "url": "https://willyml1979-dotcom.github.io/vancouver-honda-mirror/used/1c0086d95c03.html",
@@ -2223,12 +2259,6 @@
       "condition": "used"
     },
     {
-      "name": "Discovery HSE Luxury2017 Land Rover",
-      "vin": "SALRHBBV5HA016925",
-      "url": "https://willyml1979-dotcom.github.io/vancouver-honda-mirror/used/2fa700d60cfe.html",
-      "condition": "used"
-    },
-    {
       "name": "Discovery Diesel Td6 HSE2018 Land Rover",
       "vin": "SALRR2RKXJA057307",
       "url": "https://willyml1979-dotcom.github.io/vancouver-honda-mirror/used/611417df9d58.html",
@@ -2274,12 +2304,6 @@
       "name": "Range Rover Evoque 237hp HSE DYNAMIC2018 Land Rover",
       "vin": "SALVD2RX3JH299890",
       "url": "https://willyml1979-dotcom.github.io/vancouver-honda-mirror/used/d884ad246fb9.html",
-      "condition": "used"
-    },
-    {
-      "name": "Range Rover Evoque P250 R-Dynamic SE2021 Land Rover",
-      "vin": "SALZL2FX9MH152888",
-      "url": "https://willyml1979-dotcom.github.io/vancouver-honda-mirror/used/2ad4b48c55c6.html",
       "condition": "used"
     },
     {
@@ -2336,6 +2360,12 @@
       "name": "Range Rover Sport V8 Supercharged Autobiography Dynamic (2)2019 Land Rover",
       "vin": "SALWV2RE5KA875974",
       "url": "https://willyml1979-dotcom.github.io/vancouver-honda-mirror/used/3292b5d11b8a.html",
+      "condition": "used"
+    },
+    {
+      "name": "Range Rover Sport V8 Supercharged HSE Dynamic2020 Land Rover",
+      "vin": "SALWR2SE8LA890954",
+      "url": "https://willyml1979-dotcom.github.io/vancouver-honda-mirror/used/111f5aede11f.html",
       "condition": "used"
     },
     {
@@ -2459,6 +2489,12 @@
       "condition": "used"
     },
     {
+      "name": "Range Rover Sport P400 Dynamic SE2026 Land Rover",
+      "vin": "SAL1L9FUXTA624731",
+      "url": "https://willyml1979-dotcom.github.io/vancouver-honda-mirror/used/ca1e8ff11abe.html",
+      "condition": "used"
+    },
+    {
       "name": "Range Rover Velar P380 HSE R-Dynamic2019 Land Rover",
       "vin": "SALYM2EV3KA783005",
       "url": "https://willyml1979-dotcom.github.io/vancouver-honda-mirror/used/efd436e57264.html",
@@ -2546,6 +2582,12 @@
       "name": "Range Rover 5.0L V8 Supercharged P525 Westminster SWB2021 Land Rover",
       "vin": "SALGS2SE2MA415990",
       "url": "https://willyml1979-dotcom.github.io/vancouver-honda-mirror/used/627498f7446c.html",
+      "condition": "used"
+    },
+    {
+      "name": "Range Rover 5.0L V8 Supercharged P525 Westminster SWB2021 Land Rover",
+      "vin": "SALGS2SE9MA420135",
+      "url": "https://willyml1979-dotcom.github.io/vancouver-honda-mirror/used/f894bf856c5d.html",
       "condition": "used"
     },
     {
@@ -2763,12 +2805,6 @@
       "condition": "used"
     },
     {
-      "name": "Levante S2017 Maserati",
-      "vin": "ZN661YUL3HX245645",
-      "url": "https://willyml1979-dotcom.github.io/vancouver-honda-mirror/used/fc080b20773e.html",
-      "condition": "used"
-    },
-    {
       "name": "Quattroporte S Q4 GranLusso2017 Maserati",
       "vin": "ZAM56RRL7H1197479",
       "url": "https://willyml1979-dotcom.github.io/vancouver-honda-mirror/used/af739fd7453a.html",
@@ -2822,6 +2858,12 @@
       "name": "CX-50 GT AWD2024 Mazda",
       "vin": "7MMVABDMXRN217020",
       "url": "https://willyml1979-dotcom.github.io/vancouver-honda-mirror/used/97de4cf15b49.html",
+      "condition": "used"
+    },
+    {
+      "name": "CX-70 PHEV GS-L AWD2025 Mazda",
+      "vin": "JM3KJCHA4S1107495",
+      "url": "https://willyml1979-dotcom.github.io/vancouver-honda-mirror/used/4589d65977a0.html",
       "condition": "used"
     },
     {
@@ -2967,6 +3009,12 @@
       "condition": "used"
     },
     {
+      "name": "C300 4MATIC Sedan2019 Mercedes-Benz",
+      "vin": "55SWF8EB6KU319780",
+      "url": "https://willyml1979-dotcom.github.io/vancouver-honda-mirror/used/78fca9805948.html",
+      "condition": "used"
+    },
+    {
       "name": "C300 4MATIC Sedan2020 Mercedes-Benz",
       "vin": "55SWF8EB4LU326955",
       "url": "https://willyml1979-dotcom.github.io/vancouver-honda-mirror/used/d50b8041aca5.html",
@@ -3006,12 +3054,6 @@
       "name": "C300 4MATIC Sedan2023 Mercedes-Benz",
       "vin": "W1KAF4HB7PR082708",
       "url": "https://willyml1979-dotcom.github.io/vancouver-honda-mirror/used/041e2c759963.html",
-      "condition": "used"
-    },
-    {
-      "name": "C300 4MATIC Sedan2023 Mercedes-Benz",
-      "vin": "W1KAF4HB6PR086622",
-      "url": "https://willyml1979-dotcom.github.io/vancouver-honda-mirror/used/9886caf553bc.html",
       "condition": "used"
     },
     {
@@ -3139,6 +3181,12 @@
       "condition": "used"
     },
     {
+      "name": "CLA35 AMG 4MATIC Coupe2023 Mercedes-Benz",
+      "vin": "W1K5J5BB5PN379062",
+      "url": "https://willyml1979-dotcom.github.io/vancouver-honda-mirror/used/da292d1caf3b.html",
+      "condition": "used"
+    },
+    {
       "name": "CLE300 4MATIC Cabriolet2024 Mercedes-Benz",
       "vin": "W1KMK4HB0RF040166",
       "url": "https://willyml1979-dotcom.github.io/vancouver-honda-mirror/used/e125000d0f33.html",
@@ -3181,14 +3229,6 @@
       "condition": "used"
     },
     {
-      "name": "CLK63 AMG Coupe2007 Mercedes-Benz",
-      "vin": "WDB2093771F222301",
-      "url": "https://willyml1979-dotcom.github.io/vancouver-honda-mirror/used/c69449e7b504.html",
-      "condition": "used",
-      "price": 46995.0,
-      "price_currency": "CAD"
-    },
-    {
       "name": "CLS450 4MATIC Coupe2019 Mercedes-Benz",
       "vin": "WDD2J5KB7KA011274",
       "url": "https://willyml1979-dotcom.github.io/vancouver-honda-mirror/used/f78469d43042.html",
@@ -3209,6 +3249,12 @@
       "condition": "used"
     },
     {
+      "name": "E350 4MATIC Sedan2023 Mercedes-Benz",
+      "vin": "W1KZF8EB8PB157648",
+      "url": "https://willyml1979-dotcom.github.io/vancouver-honda-mirror/used/5e86866516c6.html",
+      "condition": "used"
+    },
+    {
       "name": "E350 4MATIC Sedan2025 Mercedes-Benz",
       "vin": "W1KLF4HB3SA148042",
       "url": "https://willyml1979-dotcom.github.io/vancouver-honda-mirror/used/792b9ce601b2.html",
@@ -3218,12 +3264,6 @@
       "name": "E350 4MATIC Sedan2025 Mercedes-Benz",
       "vin": "W1KLF4HB9SA130337",
       "url": "https://willyml1979-dotcom.github.io/vancouver-honda-mirror/used/1968f5e8657d.html",
-      "condition": "used"
-    },
-    {
-      "name": "E400 4MATIC Coupe2018 Mercedes-Benz",
-      "vin": "WDD1J6GB2JF008682",
-      "url": "https://willyml1979-dotcom.github.io/vancouver-honda-mirror/used/4f9a577b3e9f.html",
       "condition": "used"
     },
     {
@@ -3347,6 +3387,12 @@
       "condition": "used"
     },
     {
+      "name": "EQE500 4MATIC Sedan2023 Mercedes-Benz",
+      "vin": "W1KEG2CBXPF021283",
+      "url": "https://willyml1979-dotcom.github.io/vancouver-honda-mirror/used/8be442a2def1.html",
+      "condition": "used"
+    },
+    {
       "name": "EQS AMG 4MATIC+ Sedan2023 Mercedes-Benz",
       "vin": "W1KCG5FB4PA040879",
       "url": "https://willyml1979-dotcom.github.io/vancouver-honda-mirror/used/18a5560c8d83.html",
@@ -3362,6 +3408,12 @@
       "name": "EQS580 4MATIC Sedan2023 Mercedes-Benz",
       "vin": "W1KCG4EB6PA038580",
       "url": "https://willyml1979-dotcom.github.io/vancouver-honda-mirror/used/89f069e123f3.html",
+      "condition": "used"
+    },
+    {
+      "name": "EQS580 4MATIC Sedan2023 Mercedes-Benz",
+      "vin": "W1KCG4EB2PA040598",
+      "url": "https://willyml1979-dotcom.github.io/vancouver-honda-mirror/used/4fb3774b7083.html",
       "condition": "used"
     },
     {
@@ -3386,6 +3438,12 @@
       "name": "G580e SUV2025 Mercedes-Benz",
       "vin": "W1NWM0AB0SX013042",
       "url": "https://willyml1979-dotcom.github.io/vancouver-honda-mirror/used/dc153f0054ef.html",
+      "condition": "used"
+    },
+    {
+      "name": "G63 AMG SUV2019 Mercedes-Benz",
+      "vin": "WDCYC7HJ8KX311583",
+      "url": "https://willyml1979-dotcom.github.io/vancouver-honda-mirror/used/775432c3483b.html",
       "condition": "used"
     },
     {
@@ -3571,12 +3629,6 @@
       "condition": "used"
     },
     {
-      "name": "GLB250 4MATIC SUV2023 Mercedes-Benz",
-      "vin": "W1N4M4HB9PW311266",
-      "url": "https://willyml1979-dotcom.github.io/vancouver-honda-mirror/used/bccfc85ee010.html",
-      "condition": "used"
-    },
-    {
       "name": "GLB250 4MATIC SUV2025 Mercedes-Benz",
       "vin": "W1N4M4HB8SW418866",
       "url": "https://willyml1979-dotcom.github.io/vancouver-honda-mirror/used/a609dbd3fb3c.html",
@@ -3592,12 +3644,6 @@
       "name": "GLB250 4MATIC SUV2025 Mercedes-Benz",
       "vin": "W1N4M4HB3SW401764",
       "url": "https://willyml1979-dotcom.github.io/vancouver-honda-mirror/used/b4b8e48e3052.html",
-      "condition": "used"
-    },
-    {
-      "name": "GLB35 AMG 4MATIC SUV2022 Mercedes-Benz",
-      "vin": "W1N4M5BB8NW258216",
-      "url": "https://willyml1979-dotcom.github.io/vancouver-honda-mirror/used/68c3c1a415a9.html",
       "condition": "used"
     },
     {
@@ -3628,12 +3674,6 @@
       "name": "GLC300 4MATIC SUV2021 Mercedes-Benz",
       "vin": "W1N0G8EB9MV282113",
       "url": "https://willyml1979-dotcom.github.io/vancouver-honda-mirror/used/8513af68e5ee.html",
-      "condition": "used"
-    },
-    {
-      "name": "GLC300 4MATIC SUV2021 Mercedes-Benz",
-      "vin": "W1N0G8EB7MV319787",
-      "url": "https://willyml1979-dotcom.github.io/vancouver-honda-mirror/used/c3cf52f2ceed.html",
       "condition": "used"
     },
     {
@@ -3805,6 +3845,12 @@
       "condition": "used"
     },
     {
+      "name": "GLC300 4MATIC Coupe2023 Mercedes-Benz",
+      "vin": "W1N0J8EB8PG152351",
+      "url": "https://willyml1979-dotcom.github.io/vancouver-honda-mirror/used/e32799f015fc.html",
+      "condition": "used"
+    },
+    {
       "name": "GLC300 4MATIC SUV2024 Mercedes-Benz",
       "vin": "W1NKM4HB8RF178879",
       "url": "https://willyml1979-dotcom.github.io/vancouver-honda-mirror/used/e349d92b44b9.html",
@@ -3901,6 +3947,12 @@
       "condition": "used"
     },
     {
+      "name": "GLC43 AMG 4MATIC SUV2022 Mercedes-Benz",
+      "vin": "W1N0G6EB2NV364741",
+      "url": "https://willyml1979-dotcom.github.io/vancouver-honda-mirror/used/5de93a42bc8c.html",
+      "condition": "used"
+    },
+    {
       "name": "GLE 3502021 Mercedes-Benz",
       "vin": "4JGFB4KB1MA298323",
       "url": "https://willyml1979-dotcom.github.io/vancouver-honda-mirror/used/14e3311aaed1.html",
@@ -3934,12 +3986,6 @@
       "name": "GLE350 4MATIC SUV2022 Mercedes-Benz",
       "vin": "4JGFB4KB6NA602439",
       "url": "https://willyml1979-dotcom.github.io/vancouver-honda-mirror/used/a703b1c65772.html",
-      "condition": "used"
-    },
-    {
-      "name": "GLE350 4MATIC SUV2022 Mercedes-Benz",
-      "vin": "4JGFB4KB0NA700110",
-      "url": "https://willyml1979-dotcom.github.io/vancouver-honda-mirror/used/99c616adbf27.html",
       "condition": "used"
     },
     {
@@ -3994,6 +4040,12 @@
       "name": "GLE450 4MATIC SUV2022 Mercedes-Benz",
       "vin": "4JGFB5KB1NA774917",
       "url": "https://willyml1979-dotcom.github.io/vancouver-honda-mirror/used/43f6dd62ccd4.html",
+      "condition": "used"
+    },
+    {
+      "name": "GLE450 4MATIC SUV2022 Mercedes-Benz",
+      "vin": "4JGFB5KB0NA709136",
+      "url": "https://willyml1979-dotcom.github.io/vancouver-honda-mirror/used/cb9a519c0da0.html",
       "condition": "used"
     },
     {
@@ -4450,12 +4502,6 @@
     },
     {
       "name": "Frontier Crew Cab PRO-4X 4x4 at2023 Nissan",
-      "vin": "1N6ED1EK7PN612832",
-      "url": "https://willyml1979-dotcom.github.io/vancouver-honda-mirror/used/b14add1cc313.html",
-      "condition": "used"
-    },
-    {
-      "name": "Frontier Crew Cab PRO-4X 4x4 at2023 Nissan",
       "vin": "1N6ED1EK3PN601925",
       "url": "https://willyml1979-dotcom.github.io/vancouver-honda-mirror/used/b56b69b46f5e.html",
       "condition": "used"
@@ -4600,14 +4646,6 @@
       "url": "https://willyml1979-dotcom.github.io/vancouver-honda-mirror/used/dc92c3255a11.html",
       "condition": "used",
       "price": 7999.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "Rogue S AWD CVT2013 Nissan",
-      "vin": "JN8AS5MV7DW147599",
-      "url": "https://willyml1979-dotcom.github.io/vancouver-honda-mirror/used/24687d274d7c.html",
-      "condition": "used",
-      "price": 9999.0,
       "price_currency": "CAD"
     },
     {
@@ -5447,9 +5485,9 @@
       "price_currency": "CAD"
     },
     {
-      "name": "Outback 3.6R Limited w/ Technology at2016 Subaru",
-      "vin": "4S4BSFNC7G3212228",
-      "url": "https://willyml1979-dotcom.github.io/vancouver-honda-mirror/used/be53a5464bab.html",
+      "name": "Outback 3.6R Limited at2019 Subaru",
+      "vin": "4S4BSFNC2K3218365",
+      "url": "https://willyml1979-dotcom.github.io/vancouver-honda-mirror/used/3d6257935947.html",
       "condition": "used"
     },
     {
@@ -5746,6 +5784,12 @@
       "name": "Land Cruiser 19582025 Toyota",
       "vin": "JTEABFAJ4SK025544",
       "url": "https://willyml1979-dotcom.github.io/vancouver-honda-mirror/used/ea28c8026a96.html",
+      "condition": "used"
+    },
+    {
+      "name": "Land Cruiser 19582025 Toyota",
+      "vin": "JTEABFAJ4SK019095",
+      "url": "https://willyml1979-dotcom.github.io/vancouver-honda-mirror/used/fcafb0ba1ea7.html",
       "condition": "used"
     },
     {
